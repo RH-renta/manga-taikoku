@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>漫画大国｜そのコマの、向こうへ。</title>
+  <meta name="description" content="紙の都市からインクの宇宙、そして白紙の原稿へ。架空の漫画ミュージアム「漫画大国」の3つの世界と、料金・来館予約（見本）の案内。">
+  <meta property="og:title" content="漫画大国｜そのコマの、向こうへ。">
+  <meta property="og:description" content="紙の都市からインクの宇宙へ。架空の漫画ミュージアム「漫画大国」の3つの世界をめぐり、来館日を選べます（予約は見本）。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:url" content="https://rh-renta.github.io/manga-taikoku/">
+  <meta property="og:image" content="https://rh-renta.github.io/manga-taikoku/images/ogp.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#101b18">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="images/paper-city-1600.webp" imagesrcset="images/paper-city-800.webp 800w, images/paper-city-1600.webp 1600w" imagesizes="100vw">
+  <link rel="stylesheet" href="style.css">
+  <meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'; base-uri 'none'">
+  <script>
+    // 読み込み中も上部の高さを保つ。外部JSが失敗したら通常の案内を残す。
+    document.documentElement.classList.add("js-pending");
+    document.addEventListener("DOMContentLoaded", () => {
+      document.documentElement.classList.remove("js-pending");
+    }, { once: true });
+  </script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+
+  <div class="progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="#top" aria-label="漫画大国 トップへ">
+        <span class="logo-ja">漫画大国</span>
+        <span class="logo-en">MANGA TAIKOKU</span>
+      </a>
+      <button class="menu-toggle" aria-label="メニュー" type="button" aria-expanded="false" aria-controls="global-nav">
+        <span class="menu-bar" aria-hidden="true"></span>
+        <span class="menu-label">メニュー</span>
+      </button>
+      <nav id="global-nav" class="global-nav" aria-label="メインメニュー">
+        <ul>
+          <li><a href="#worlds">3つの世界</a></li>
+          <li><a href="#draw">一コマ描く</a></li>
+          <li><a href="#price">料金と時間</a></li>
+          <li><a href="#access">アクセス</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary btn-small header-cta" href="#reserve">予約する</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-stage">
+        <picture class="hero-art">
+          <source type="image/webp" srcset="images/paper-city-800.webp 800w, images/paper-city-1600.webp 1600w" sizes="100vw">
+          <img src="images/paper-city-1600.webp" width="1600" height="900" alt="原稿の紙でできた古い街並み。雨に濡れた石畳の先に、ライム色に光る門がある。" fetchpriority="high">
+        </picture>
+        <div class="shards" aria-hidden="true"></div>
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">A FICTIONAL MANGA MUSEUM</p>
+          <h1 id="hero-title"><span>そのコマの、</span><span>向こうへ。</span></h1>
+          <dl class="facts">
+            <div><dt>開館</dt><dd>10:00–19:00</dd></div>
+            <div><dt>休館</dt><dd>毎週火曜</dd></div>
+            <div><dt>入館料</dt><dd>2,400円〜<span>（学生1,600円）</span></dd></div>
+          </dl>
+          <p class="hero-lead"><span class="nb">紙の都市から、</span><span class="nb">インクの宇宙へ。</span><br><span class="nb">漫画の中を歩いてめぐる、</span><span class="nb">架空のミュージアム。</span></p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#reserve">来館日を選ぶ</a>
+            <a class="btn btn-ghost" href="#worlds">3つの世界を見る</a>
+          </div>
+          <p class="hero-note">漫画大国は架空の施設です。予約は見本で、どこにも送信されません。</p>
+        </div>
+        <p class="scroll-hint" aria-hidden="true">SCROLL</p>
+      </div>
+    </section>
+
+    <section class="section dark" id="worlds" aria-labelledby="worlds-title">
+      <div class="container stage">
+        <div class="world-head">
+        <p class="eyebrow">01 — WORLDS</p>
+        <h2 id="worlds-title" class="reveal"><span>3つの世界</span></h2>
+        <p class="section-lead">館内は3つの部屋でできています。1部屋ずつ、紙がほどけるように景色が変わります。ひと回りの目安は約60分です。</p>
+
+        <div class="tabs" role="tablist" aria-label="展示の世界を選ぶ">
+          <button class="tab" role="tab" type="button" id="tab-city" aria-controls="room-city" aria-selected="true">
+            <span class="tab-no">01</span>紙の都市
+          </button>
+          <button class="tab" role="tab" type="button" id="tab-cosmos" aria-controls="room-cosmos" aria-selected="false" tabindex="-1">
+            <span class="tab-no">02</span>インクの宇宙
+          </button>
+          <button class="tab" role="tab" type="button" id="tab-blank" aria-controls="room-blank" aria-selected="false" tabindex="-1">
+            <span class="tab-no">03</span>白紙の原稿
+          </button>
+        </div>
+
+        </div>
+        <div class="spread">
+        <article class="room" id="room-city">
+          <div class="koma">
+            <div class="wide"><img src="images/paper-city-800.webp" srcset="images/paper-city-800.webp 800w, images/paper-city-1600.webp 1600w" sizes="100vw" width="800" height="450" loading="lazy" alt="原稿の紙が舞う、桜と提灯の古い街並み。"></div>
+            <div class="detail" aria-hidden="true"><img src="images/paper-city-800.webp" srcset="images/paper-city-800.webp 800w, images/paper-city-1600.webp 1600w" sizes="100vw" width="800" height="450" loading="lazy" alt=""></div>
+            <div class="detail" aria-hidden="true"><img src="images/paper-city-800.webp" srcset="images/paper-city-800.webp 800w, images/paper-city-1600.webp 1600w" sizes="100vw" width="800" height="450" loading="lazy" alt=""></div>
+            <span class="vertical" aria-hidden="true">紙の都市</span>
+            <span class="folio" aria-hidden="true">01</span>
+          </div>
+          <div class="panel-body">
+            <p class="room-caption">ROOM 01 ／ THE PAPER CITY</p>
+            <h3>紙の都市</h3>
+            <p>雨上がりの古い街並みは、よく見るとすべて原稿の紙でできています。軒先の提灯も、空にかかる橋も、ペンの線で描かれたもの。歩くたびに紙がめくれ、次の部屋への道が開きます。</p>
+            <ul class="points">
+              <li>高さ6mの「紙の街並み」を歩ける</li>
+              <li>壁のコマをのぞくと、街の住人の会話が読める</li>
+              <li>出口の光る門から、次の部屋へ</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="room" id="room-cosmos">
+          <div class="koma">
+            <div class="wide"><img src="images/ink-cosmos-800.webp" srcset="images/ink-cosmos-800.webp 800w, images/ink-cosmos-1600.webp 1600w" sizes="100vw" width="800" height="450" loading="lazy" alt="インクの夜空を泳ぐ紙のクジラと、浮かぶ島々の街。"></div>
+            <div class="detail" aria-hidden="true"><img src="images/ink-cosmos-800.webp" srcset="images/ink-cosmos-800.webp 800w, images/ink-cosmos-1600.webp 1600w" sizes="100vw" width="800" height="450" loading="lazy" alt=""></div>
+            <div class="detail" aria-hidden="true"><img src="images/ink-cosmos-800.webp" srcset="images/ink-cosmos-800.webp 800w, images/ink-cosmos-1600.webp 1600w" sizes="100vw" width="800" height="450" loading="lazy" alt=""></div>
+            <span class="vertical" aria-hidden="true">インクの宇宙</span>
+            <span class="folio" aria-hidden="true">02</span>
+          </div>
+          <div class="panel-body">
+            <p class="room-caption">ROOM 02 ／ THE INK COSMOS</p>
+            <h3>インクの宇宙</h3>
+            <p>暗い部屋に入ると、頭上を紙のクジラがゆっくり泳いでいきます。足元には浮かぶ島の街。インクの点で描かれた星のあいだを、原稿の紙が流れていきます。</p>
+            <ul class="points">
+              <li>全長14mの「紙のクジラ」が頭上を泳ぐ</li>
+              <li>床に映る星座は、名作のコマの形</li>
+              <li>15分ごとに、宇宙が紙にほどける演出</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="room" id="room-blank">
+          <div class="koma">
+            <div class="wide manuscript">
+              <span>その先は、まだ白紙。</span>
+              <svg viewBox="0 0 500 120" aria-hidden="true">
+                <path class="trace" pathLength="1" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" d="M5 86 Q90 110 177 62 C312 -18 293 118 215 87 Q172 58 326 67 T498 18"/>
+              </svg>
+            </div>
+            <div class="detail manuscript" aria-hidden="true"></div>
+            <div class="detail manuscript" aria-hidden="true"></div>
+            <span class="vertical" aria-hidden="true">白紙の原稿</span>
+            <span class="folio" aria-hidden="true">03</span>
+          </div>
+          <div class="panel-body">
+            <p class="room-caption">ROOM 03 ／ THE BLANK PAGE</p>
+            <h3>白紙の原稿</h3>
+            <p>最後の部屋は、壁も床も真っ白な原稿用紙。ここではあなたがペンを持ちます。描いた一コマは壁に映し出され、次に来た人の景色の一部になります。</p>
+            <ul class="points">
+              <li>大きな原稿に、自由に一コマ描ける</li>
+              <li>描いた絵はその場で壁に映る</li>
+              <li>下の「一コマ描く」で、先にお試しできます</li>
+            </ul>
+          </div>
+        </article>
+        </div>
+        <div class="meter" aria-hidden="true"><span>ROOM 01 / 03</span><i></i><i></i><i></i></div>
+      </div>
+    </section>
+
+    <section class="section dark draw-section" id="draw" aria-labelledby="draw-title">
+      <div class="container draw-grid">
+        <div>
+          <p class="eyebrow">02 — TRY</p>
+          <h2 id="draw-title" class="reveal"><span>一コマ、描いてみる</span></h2>
+          <p class="section-lead">白紙の原稿の部屋を、ここで先に体験できます。指かマウスで線を描いて、気に入ったら画像で保存してください。</p>
+          <p class="small-note">描いた絵はどこにも送られません。ページを閉じると消えます。</p>
+        </div>
+        <div class="draw-box">
+          <canvas id="draw-canvas" width="1200" height="900" aria-label="一コマを描く場所。指やマウスで線を描けます。"></canvas>
+          <p class="draw-fallback">この体験にはJavaScriptが必要です。</p>
+          <div class="draw-tools" role="group" aria-label="描く道具">
+            <button type="button" class="tool is-active" data-color="#101b18" aria-pressed="true">墨</button>
+            <button type="button" class="tool" data-color="#5f8a00" aria-pressed="false">ライム</button>
+            <button type="button" class="tool" id="draw-undo">取り消す</button>
+            <button type="button" class="tool" id="draw-clear">全部消す</button>
+            <button type="button" class="tool tool-save" id="draw-save" disabled>PNGで保存</button>
+          </div>
+          <p class="draw-status" id="draw-status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light" id="price" aria-labelledby="price-title">
+      <div class="container">
+        <p class="eyebrow">03 — TICKETS</p>
+        <h2 id="price-title" class="reveal"><span>料金と時間</span></h2>
+        <p id="rates">入館料（税込・架空の料金）</p>
+        <ul class="tickets" role="list" aria-labelledby="rates">
+          <li tabindex="0">
+            <h3><span aria-hidden="true">NO. 01</span>一般</h3>
+            <div><strong>2,400円</strong><p>高校生以上（学生券を使う方を除く）</p></div>
+          </li>
+          <li tabindex="0">
+            <h3><span aria-hidden="true">NO. 02</span>学生</h3>
+            <div><strong>1,600円</strong><p>中学生・高校生（学生証が必要）</p></div>
+          </li>
+          <li tabindex="0">
+            <h3><span aria-hidden="true">NO. 03</span>小学生</h3>
+            <div><strong>800円</strong><p>小学生</p></div>
+          </li>
+          <li tabindex="0">
+            <h3><span aria-hidden="true">NO. 04</span>未就学児</h3>
+            <div><strong>無料</strong><p>一般・学生1名につき2名まで</p></div>
+          </li>
+        </ul>
+          <dl class="hours">
+            <div><dt>開館時間</dt><dd>10:00〜19:00<span>（最終入館 18:00）</span></dd></div>
+            <div><dt>休館日</dt><dd>毎週火曜</dd></div>
+            <div><dt>入館</dt><dd>30分ごとの時間指定<span>（10:00〜18:00）</span></dd></div>
+            <div><dt>所要時間</dt><dd>約60分</dd></div>
+          </dl>
+        <h3 class="flow-title">当日の流れ</h3>
+        <ol class="flow">
+          <li>日時を選んで予約</li>
+          <li>入館時間に光る門へ</li>
+          <li>3つの部屋を約60分</li>
+        </ol>
+        <p class="center"><a class="btn btn-dark" href="#reserve">この料金で来館日を選ぶ</a></p>
+      </div>
+    </section>
+
+    <section class="section light reserve-section" id="reserve" aria-labelledby="reserve-title">
+      <div class="container">
+        <p class="eyebrow">04 — RESERVE</p>
+        <h2 id="reserve-title" class="reveal"><span>来館日を予約する<small class="stamp">見本</small></span></h2>
+        <p class="notice"><strong>これは予約の見本です。</strong>架空のお名前とメールでお試しください。入力内容は送信・保存されません。</p>
+
+        <p class="nojs-note">予約の見本を試すにはJavaScriptが必要です。料金は上の入場券でご確認ください。</p>
+        <form autocomplete="off" class="reserve-form" id="reserve-form" novalidate>
+          <div class="form-main">
+            <fieldset>
+              <legend>① 日時</legend>
+              <div class="field">
+                <label for="visit-date">来館日 <span class="req">必須</span></label>
+                <input type="date" id="visit-date" required aria-describedby="err-date hint-date">
+                <p class="hint" id="hint-date">日本時間で今日から90日先まで。火曜は休館日です。</p>
+                <p class="field-error" id="err-date" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="visit-time">入館時間 <span class="req">必須</span></label>
+                <select id="visit-time" required aria-describedby="err-time">
+                  <option value="">選んでください</option>
+                </select>
+                <p class="field-error" id="err-time" aria-live="polite"></p>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>② 人数（合計1〜10名）</legend>
+              <p class="hint">一般または学生を1名以上含めてください。未就学児は一般・学生1名につき2名までです。</p>
+              <div class="counters">
+                <div class="counter" data-price="2400">
+                  <label for="n-adult">一般<span>2,400円</span></label>
+                  <div class="stepper">
+                    <button type="button" class="step" data-step="-1" aria-label="一般を1人減らす">−</button>
+                    <input type="text" aria-describedby="err-people" id="n-adult" value="1" inputmode="numeric">
+                    <button type="button" class="step" data-step="1" aria-label="一般を1人増やす">＋</button>
+                  </div>
+                </div>
+                <div class="counter" data-price="1600">
+                  <label for="n-student">学生<span>1,600円</span></label>
+                  <div class="stepper">
+                    <button type="button" class="step" data-step="-1" aria-label="学生を1人減らす">−</button>
+                    <input type="text" aria-describedby="err-people" id="n-student" value="0" inputmode="numeric">
+                    <button type="button" class="step" data-step="1" aria-label="学生を1人増やす">＋</button>
+                  </div>
+                </div>
+                <div class="counter" data-price="800">
+                  <label for="n-child">小学生<span>800円</span></label>
+                  <div class="stepper">
+                    <button type="button" class="step" data-step="-1" aria-label="小学生を1人減らす">−</button>
+                    <input type="text" aria-describedby="err-people" id="n-child" value="0" inputmode="numeric">
+                    <button type="button" class="step" data-step="1" aria-label="小学生を1人増やす">＋</button>
+                  </div>
+                </div>
+                <div class="counter" data-price="0">
+                  <label for="n-infant">未就学児<span>無料</span></label>
+                  <div class="stepper">
+                    <button type="button" class="step" data-step="-1" aria-label="未就学児を1人減らす">−</button>
+                    <input type="text" aria-describedby="err-people" id="n-infant" value="0" inputmode="numeric">
+                    <button type="button" class="step" data-step="1" aria-label="未就学児を1人増やす">＋</button>
+                  </div>
+                </div>
+              </div>
+              <p class="field-error" id="err-people" aria-live="polite"></p>
+            </fieldset>
+
+            <fieldset>
+              <legend>③ 代表者</legend>
+              <div class="field">
+                <label for="name">お名前 <span class="req">必須</span></label>
+                <input type="text" id="name" placeholder="例　漫画 花子" maxlength="40" required aria-describedby="err-name">
+                <p class="field-error" id="err-name" aria-live="polite"></p>
+              </div>
+              <div class="field">
+                <label for="email">メールアドレス <span class="req">必須</span></label>
+                <input type="email" id="email" placeholder="例　demo@example.com" required aria-describedby="err-email">
+                <p class="field-error" id="err-email" aria-live="polite"></p>
+              </div>
+            </fieldset>
+          </div>
+
+          <aside class="summary" aria-label="ライブ入場券">
+            <div class="stub"><h3>漫画大国</h3><span>入場券・見本</span></div>
+            <dl class="live">
+              <div><dt>来館日</dt><dd id="live-date">—</dd></div>
+              <div><dt>入館時間</dt><dd id="live-time">—</dd></div>
+            </dl>
+            <p id="live-counts"></p>
+            <p class="summary-label">合計</p>
+            <p class="summary-total"><output id="total" for="n-adult n-student n-child n-infant">2,400</output><span>円</span></p>
+            <p class="summary-people" id="summary-people">1名</p>
+            <svg class="barcode" viewBox="0 0 216 28" aria-hidden="true">
+              <defs><pattern id="code" width="36" height="28" patternUnits="userSpaceOnUse">
+                <path stroke="currentColor" stroke-width="28" stroke-dasharray="2 2 1 2 4 1 1 4 3 2 1 1 2 2 5 3" d="M0 14h36"/>
+              </pattern></defs>
+              <rect width="216" height="28" fill="url(#code)"/>
+            </svg>
+            <p id="recheck" role="status"></p>
+            <button type="submit" disabled class="btn btn-dark btn-block">内容を確認する</button>
+            <p class="small-note">見本のため、送信はされません。</p>
+          </aside>
+        </form>
+
+        <div class="confirm" id="confirm" tabindex="-1" hidden>
+          <h3>入力内容の確認（見本）</h3>
+          <dl id="confirm-list"></dl>
+          <p class="confirm-note">これは見本なので、予約は確定していません。入力内容は送信されません。</p>
+          <button type="button" class="btn btn-ghost-dark" id="confirm-back">入力に戻る</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section light" id="access" aria-labelledby="access-title">
+      <div class="container access-grid">
+        <div>
+          <p class="eyebrow">05 — ACCESS</p>
+          <h2 id="access-title" class="reveal"><span>アクセス</span></h2>
+          <address>〒000-0000 紙ノ国 墨ヶ丘 原稿町1-1（架空の住所）</address>
+          <ol class="route">
+            <li>「原稿町駅」の北口を出る</li>
+            <li>紙の看板が並ぶ商店街を、まっすぐ5分</li>
+            <li>ライム色に光る門が入口です</li>
+          </ol>
+          <p class="small-note">駐車場はありません。電車・バスでお越しください。</p>
+        </div>
+        <svg class="map" role="img" aria-label="原稿町駅の北口から商店街を北へ徒歩5分で漫画大国に着く略地図" viewBox="0 0 420 320">
+          <defs>
+            <pattern id="shops" width="56" height="50" patternUnits="userSpaceOnUse">
+              <path stroke="var(--line)" fill="var(--paper)" d="M3 4h50v40H3z M3 14h50 M13 4v10m12-10v10m12-10v10"/>
+            </pattern>
+          </defs>
+          <path fill="url(#shops)" d="M0 0H144V122H0z M0 151H144V238H0z M220 0H420V122H220z M220 151H420V238H220z"/>
+          <path stroke="currentColor" fill="none" d="M0 271H420M0 282H420M39 67V26l-7 17h14l-7-17"/>
+          <path stroke="currentColor" stroke-width="14" stroke-dasharray="2 8" d="M0 276H420"/>
+          <path fill="var(--ink)" d="M104 254H260V300H104zM151 31h62v12h-6v35h-50V43h-6z"/>
+          <path fill="var(--acid)" d="M170 78V60a12 12 0 0 1 24 0V78z"/>
+          <path class="trace" pathLength="1" d="M182 253V84" fill="none" stroke="var(--moss)" stroke-width="5"/>
+          <path stroke="var(--moss)" stroke-width="5" d="M171 100l11-16 11 16" fill="none"/>
+          <circle cx="182" cy="250" r="7" fill="var(--moss)"/>
+          <path fill="var(--sheet)" d="M221 31H365V78H221zM218 103H397V177H218zM202 213H275V247H202z"/>
+          <text x="39" y="90" text-anchor="middle">N</text>
+          <text x="233" y="63" class="destination">漫画大国</text>
+          <text x="231" y="133">紙の商店街</text>
+          <text x="231" y="162">徒歩5分</text>
+          <text x="210" y="239">北口</text>
+          <text x="182" y="285" text-anchor="middle" fill="var(--sheet)">原稿町駅</text>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section light" id="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <p class="eyebrow">06 — FAQ</p>
+        <h2 id="faq-title" class="reveal"><span>よくある質問</span></h2>
+        <div class="faq-list">
+          <details>
+            <summary>予約なしでも入れますか？</summary>
+            <p>空きがあれば入れます。土日は混み合うので、来館日と時間の予約をおすすめします。</p>
+          </details>
+          <details>
+            <summary>何分くらいで回れますか？</summary>
+            <p>3つの部屋で約60分です。白紙の原稿の部屋で描く時間を含めると、90分ほど見ておくと安心です。</p>
+          </details>
+          <details>
+            <summary>写真は撮れますか？</summary>
+            <p>フラッシュを使わなければ撮影できます。インクの宇宙の部屋は暗いので、ほかの方の迷惑にならないようお願いします。</p>
+          </details>
+          <details>
+            <summary>ベビーカー・車いすで回れますか？</summary>
+            <p>全館に段差がなく、エレベーターもあります。インクの宇宙の部屋は暗いため、係員がご案内します。</p>
+          </details>
+          <details>
+            <summary>描いた一コマはどうなりますか？</summary>
+            <p>館内では壁に映し出されます。このページで描いた絵は送信されず、PNGで保存したときだけ自分の端末に残ります。</p>
+          </details>
+          <details>
+            <summary>本当にある施設ですか？</summary>
+            <p>いいえ。漫画大国は、Web制作の練習のために作った架空の施設です。料金・住所・予約はすべて見本です。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wordmark" aria-hidden="true">MANGA TAIKOKU</div>
+    <div class="container footer-inner">
+      <div>
+        <p class="logo-ja">漫画大国</p>
+        <p class="small-note">漫画大国は架空の施設です。イラストはAIで生成しました。</p>
+      </div>
+      <nav aria-label="フッターメニュー">
+        <ul>
+          <li><a href="#worlds">3つの世界</a></li>
+          <li><a href="#price">料金と時間</a></li>
+          <li><a href="#reserve">予約（見本）</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-primary" href="#reserve">来館日を選ぶ</a>
+      <p class="copyright"><small>© 2026 MANGA TAIKOKU (fiction)</small></p>
+    </div>
+  </footer>
+
+  <a class="dock-cta is-hidden" inert aria-hidden="true" tabindex="-1" href="#reserve">来館日を選ぶ</a>
+  <button type="button" class="to-top" aria-label="ページの先頭へ戻る">↑</button>
+</body>
+</html>
