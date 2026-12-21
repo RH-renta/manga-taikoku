@@ -655,3 +655,6 @@ html:not(.js, .js-pending) .hero-stage { top: 0; }
 .theater .tab { padding: 8px 22px; }
 .js .theater .stage { row-gap: clamp(14px,3.2vh,34px); }
 #price.section { padding-top: clamp(48px,7vw,88px); }
+/* スマホでフッターのリンクを押しやすく（44px） */
+.site-footer ul { gap: 0 24px; }
+.site-footer ul a { display: inline-flex; align-items: center; min-height: 44px; }
